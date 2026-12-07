@@ -101,6 +101,19 @@ export class ProfileController {
     return await this.profileService.update(id, updateProfileDto);
   }
 
+  // Must stay above ':id', otherwise 'profile-image' is read as an id
+  @Delete('profile-image')
+  @ApiOperation({ summary: 'Remove My Profile Image' })
+  @ApiResponse({
+    status: 200,
+    description: 'Profile image removed.',
+    type: ProfileResponseDto,
+  })
+  async removeProfileImage(@GetCurrentUser('profileId') id: number) {
+    const profile = await this.profileService.removeProfileImage(id);
+    return this.toResponse(profile);
+  }
+
   @Delete(':id')
   @HttpCode(204)
   @ApiOperation({ summary: 'Delete Profile by ID' })

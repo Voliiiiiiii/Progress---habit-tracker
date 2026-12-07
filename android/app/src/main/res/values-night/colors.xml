@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_text">#E5968A</color>
+    <color name="brand_container">#45302C</color>
+
+    <color name="app_background">#1A1211</color>
+    <color name="app_surface">#2A1E1C</color>
+    <color name="field_stroke">#6A4B46</color>
+
+    <color name="error_red">#FF8A80</color>
+</resources>

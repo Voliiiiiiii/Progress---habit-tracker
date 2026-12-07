@@ -126,6 +126,22 @@ export class ProfileService {
     });
   }
 
+  async removeProfileImage(id: number): Promise<Profile> {
+    const profile = await this.profileRepository.findOne({
+      where: { id },
+      relations: ['user'],
+    });
+    if (!profile) {
+      throw new NotFoundException(`Profile with ID ${id} not found`);
+    }
+
+    // null, not undefined: TypeORM skips undefined fields on save
+    profile.profileImageData = null;
+    profile.profileImageMimeType = null;
+
+    return this.profileRepository.save(profile);
+  }
+
   async updateProfileImage(id: number, file: Multer.File): Promise<Profile> {
     const profile = await this.profileRepository.findOne({ where: { id } });
     if (!profile) {
