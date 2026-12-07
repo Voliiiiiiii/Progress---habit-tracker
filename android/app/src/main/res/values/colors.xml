@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="brand">#A44A3F</color>
+    <color name="brand_dark">#7E362E</color>
+    <!-- Brand used as text or icon color, lightened in dark mode to stay readable -->
+    <color name="brand_text">#A44A3F</color>
+    <color name="brand_container">#F4DFDB</color>
+
+    <color name="app_background">#FBF4F2</color>
+    <color name="app_surface">#FFFFFF</color>
+    <color name="field_stroke">#D9B8B3</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_faded">#4DFFFFFF</color>
+    <color name="error_red">#B3261E</color>
+
+    <!-- Schedule Status Colors -->
+    <color name="color_status_planned">#A8691A</color>
+    <color name="color_status_completed">#3D7A4E</color>
+    <color name="color_status_skipped">#776765</color>
+</resources>
